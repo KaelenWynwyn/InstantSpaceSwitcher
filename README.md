@@ -63,3 +63,19 @@ If you work at Apple, and your team owns the space switching animation, please f
 [^1]: This happens because the app is not signed, which requires a costly Apple Developer account
 [^2]: And I know for a fact there is a rdar for this
 
+
+
+---
+
+## Table of Contents
+
+- [Installation](#installation)
+- [Quick Start](#quick-start)
+- [Configuration](#configuration)
+- [Usage](#usage)
+- [API](#api)
+- [Development](#development)
+- [Contributing](#contributing)
+- [License](#license)
+
+---
