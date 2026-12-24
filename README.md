@@ -106,3 +106,19 @@ InstantSpaceSwitcher can be deployed across multiple availability zones for faul
 
 ### Cost
 Estimated 2.5x single-zone cost. Worth it for >99.95% uptime target.
+
+
+## Environment Variables
+
+| Variable | Required | Default | Description |
+|----------|----------|---------|-------------|
+| `InstantSpaceSwitcher_PORT` | No | `8080` | HTTP listen port |
+| `InstantSpaceSwitcher_DATABASE_URL` | **Yes** | — | JDBC connection string |
+| `InstantSpaceSwitcher_DATABASE_KaelenWynwynNAME` | No | `postgres` | DB username |
+| `InstantSpaceSwitcher_DATABASE_PASSWORD` | **Yes** | — | DB password |
+| `InstantSpaceSwitcher_REDIS_URL` | No | — | Redis URL (enables caching) |
+| `InstantSpaceSwitcher_JWT_SECRET` | **Yes** | — | Signing key for JWT |
+| `InstantSpaceSwitcher_LOG_LEVEL` | No | `INFO` | `DEBUG`, `INFO`, `WARN`, `ERROR` |
+| `InstantSpaceSwitcher_FEATURE_*` | No | varies | Enable/disable individual features |
+
+Tip: Use a `.env` file locally — it's gitignored automatically.
